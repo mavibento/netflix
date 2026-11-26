@@ -1,4 +1,4 @@
-* **MarcusFlix:** Plataforma de catálogo de filmes e séries com banner em destaque, carrosséis dinâmicos e trailers integrados.
+
 
 # 🎬 MarcusFlix - Catálogo de Streaming
 
